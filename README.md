@@ -16,7 +16,7 @@
   
 - <a href="https://github.com/m-yastreb/sql-practice-analysis">SQL: учебные задания</a> <br> 
 - <a href="https://github.com/m-yastreb/python-practice-analysis">Python: проекты и учебные задания</a> <br>
-- <a href="https://github.com/m-yastreb/python-practice-analysis/tree/main/moscow_metro_passenger_flow_project"> Исследовательский pet-проект на открытых данных</a> <br>  
+- <a href="https://github.com/m-yastreb/python-practice-analysis/blob/main/moscow_metro_passenger_flow_project/moscow_metro_passenger_flow_analysis.ipynb"> Исследовательский pet-проект на открытых данных</a> <br>  
 
 Пройденный мной курсы 
 
