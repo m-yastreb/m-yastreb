@@ -12,11 +12,11 @@
 
 <p> 💁 <a href="https://hh.ru/resume/e79abe23ff0f8121af0039ed1f497675584a56">Актуальное резюме</a> <br> <p> 
 
-<p> ✅ Учебные проекты: <br> 
+<p> ✅ Проекты: <br> 
   
-- <a href="https://github.com/m-yastreb/sql-practice-analysis">Получение данных с помощью запросов MySQL</a> <br> 
-
-- <a href="https://github.com/m-yastreb/python-practice-analysis">Обработка и трансформация данных с помощью Python. Построение графиков. </a> <br>  
+- <a href="https://github.com/m-yastreb/sql-practice-analysis">SQL: учебные задания</a> <br> 
+- <a href="https://github.com/m-yastreb/python-practice-analysis">Python: проекты и учебные задания</a> <br>
+- <a href="https://github.com/m-yastreb/python-practice-analysis/tree/main/moscow_metro_passenger_flow_project"> Исследовательский pet-проект на открытых данных</a> <br>  
 
 Пройденный мной курсы 
 
