@@ -4,7 +4,7 @@
 Меня зовут Маша и я аналитик данных. <br> Люблю разбираться в сложных процессах, искать причины и находить закономерности. В этом мне помогают Python, SQL и визуализиция. <p>
 
 <p> 💻 Стек технологий: <br> 
-— Языки и запросы: Python, SQL (MySQL, PostgreSQL, SQLite); <br> 
+— Языки и запросы: Python, SQL; <br> 
 — Библиотеки Python: pandas, NumPy, matplotlib / seaborn; <br> 
 — Среда и прочее: IntelliJ IDEA (PyCharm) + Git, Jupyter Notebook, OpenCode <br> 
 — Визуализация: Power BI; <br> 
