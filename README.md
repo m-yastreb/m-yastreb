@@ -4,13 +4,11 @@
 Меня зовут Маша и я аналитик данных. <br> Люблю разбираться в сложных процессах, искать причины и находить закономерности. В этом мне помогают Python, SQL и визуализиция. <p>
 
 <p> 💻 Стек технологий: <br> 
-— Python (pandas, numpy, seaborn, matplotlib); <br> 
-— SQL (MySQL, PostgreSQL, SQLite); <br> 
-— IntelliJ IDEA (PyCharm) <br> 
-— Power BI; <br> 
-— AI-ассистент GigaCode для рутинных задач; <br> 
-— Google Sheets, Excel (ВПР, сводные таблицы, функции), MS PowerPoint <br> <p>
-
+— Языки и запросы: Python, SQL (MySQL, PostgreSQL, SQLite); <br> 
+— Библиотеки Python: pandas, NumPy, matplotlib / seaborn; <br> 
+— Среда и прочее: IntelliJ IDEA (PyCharm) + Git, Jupyter Notebook, OpenCode <br> 
+— Визуализация: Power BI; <br> 
+— Аналитика и методы: описательная статистика; <br> 
 
 <p> 💁 <a href="https://hh.ru/resume/e79abe23ff0f8121af0039ed1f497675584a56">Актуальное резюме</a> <br> <p> 
 
